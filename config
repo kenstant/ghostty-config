@@ -1,0 +1,2 @@
+# Ghostty 入口：通用配置在 base.conf，改字体/分屏/快捷键等请编辑 base.conf
+config-file = base.conf
